@@ -111,12 +111,13 @@ const projectData = {
     ]
   },
   4: {
-    eyebrow: 'STATIC WEBSITE',
-    title: 'Alther.Things Handcrafted Creations',
-    desc: 'A responsive static storefront website for a handcrafted floral and crochet brand. Features product collections, custom-order info, customer reviews, FAQs, and social contact channels.',
+    eyebrow: 'CLIENT SYSTEM / POS & MANAGEMENT',
+    title: 'SNC 2018 Café & Resto Management System',
+    desc: 'A role-based café and restaurant management system with Owner, Cashier POS, and Kitchen portals — featuring hold/resume orders, discount & void approvals, 58mm/80mm thermal receipt printing, recipe-based ingredient stock deduction, sales analytics with CSV export, staff management, audit trails, and backup & restore.',
     slides: [
-      { label: 'Homepage · Coming Soon' },
-      { label: 'Products Page · Coming Soon' },
+      { label: 'Cashier POS · Coming Soon' },
+      { label: 'Kitchen Display · Coming Soon' },
+      { label: 'Analytics & Reports · Coming Soon' },
     ]
   },
   5: {
