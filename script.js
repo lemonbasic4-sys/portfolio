@@ -84,17 +84,17 @@ if ("IntersectionObserver" in window) {
 const projectData = {
   1: {
     eyebrow: 'HRIS / CAPSTONE PROJECT',
-    title: 'Raquel Pawnshop HR Workforce Analytics & Evaluation Platform',
-    desc: 'A centralized workforce and human resource information system designed to streamline employee records, performance evaluations, career progression, analytics, reporting, role-based access, and audit trails for Raquel Pawnshop.',
+    title: 'Raquel Pawnshop Human Resource Management System: A Web-based Workforce Analytics and Performance Evaluation Platform',
+    desc: 'A role-based HR management and evaluation platform built for Raquel Pawnshop featuring five portals (Admin, HR Manager, HR Supervisor, HR Staff, and Employee Self-Service), weighted KRA & Core Behavior evaluations (80%/20%), multi-step approval workflows, career movements, analytics reporting, audit trails, and database backups.',
     slides: [
-      { src: 'assets/xplit-formal-1mb.jpeg', label: 'xplit-formal-1mb.jpeg' },
+      { label: 'Admin & HR Dashboard · Coming Soon' },
       { label: 'Analytics Report · Coming Soon' },
-      { label: 'Employee Management · Coming Soon' },
+      { label: 'Employee Self-Service Portal · Coming Soon' },
     ]
   },
   2: {
     eyebrow: 'CLIENT SYSTEM / INCUBATION PROJECT',
-    title: 'Gym Management & Analytics System',
+    title: 'Core Club Gym Management & Analytics System',
     desc: 'A responsive gym management system featuring RFID-based check-ins, automated membership tracking, and analytics for monitoring attendance, sales, and member activity.',
     slides: [
       { label: 'Member Dashboard · Coming Soon' },
