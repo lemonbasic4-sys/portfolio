@@ -121,12 +121,13 @@ const projectData = {
     ]
   },
   5: {
-    eyebrow: 'GAME DEVELOPMENT PROJECT',
-    title: 'Arcade Hub',
-    desc: 'A GameMaker launcher that brings multiple arcade games together in one interactive interface, allowing players to select and launch different games from a single menu.',
+    eyebrow: 'CLIENT SYSTEM / GYM MANAGEMENT',
+    title: '707 GYM Management System',
+    desc: 'A centralized gym record-keeping and management system built for 707 GYM — featuring multi-branch member records (Main, Gomez, and St Jude), membership & subscription tracking, daily check-in/check-out attendance with photo preview, walk-in and member visit payments, analytics, CSV imports, and automated daily SQL backups.',
     slides: [
-      { label: 'Launcher Screen · Coming Soon' },
-      { label: 'Game Select · Coming Soon' },
+      { label: 'Member Dashboard · Coming Soon' },
+      { label: 'Attendance Check-in · Coming Soon' },
+      { label: 'Payments & Analytics · Coming Soon' },
     ]
   }
 };
